@@ -43,7 +43,7 @@
     "eslint-plugin-playwright": "^2.12.2",
     "globals": "^17.14.0",
     "prettier": "^3.10.1",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.73.0"
   }
